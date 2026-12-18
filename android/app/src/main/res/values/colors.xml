@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand ground: deep midnight blue. Shared with the opening sequence. -->
+    <color name="brand_midnight">#06111F</color>
+    <!-- Warm gold highlight used for the launch particle. -->
+    <color name="brand_gold_highlight">#F4D27A</color>
+</resources>

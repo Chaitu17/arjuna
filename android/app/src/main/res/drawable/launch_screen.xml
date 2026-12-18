@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android counterpart of LaunchScreen.storyboard: frame zero of the opening
+    sequence. Midnight ground plus a single gold particle, so the native window
+    background hands off to the animation with no visible seam.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/brand_midnight" />
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <size android:width="12dp" android:height="12dp" />
+            <solid android:color="@color/brand_gold_highlight" />
+        </shape>
+    </item>
+</layer-list>
